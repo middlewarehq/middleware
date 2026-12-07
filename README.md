@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Middleware is no longer maintained.** The code stays available here under the Apache 2.0 license, but issues and pull requests are no longer monitored and no new releases are planned. You are welcome to fork it.
+
 <br /><br />
 <p align="center">
 <a href="https://www.middlewarehq.com/"><img src="https://github.com/middlewarehq/middleware/blob/main/media_files/logo.png" alt="Middleware Logo" width=300px></a>
